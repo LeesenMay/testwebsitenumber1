@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Auto Detailing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h2>ELITE<span>DETAILING</span></h2>
+      <a href="#contact" class="nav-button">Get a Quote</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <p class="gold">PREMIUM AUTOMOTIVE CARE</p>
+      <h1>YOUR CAR.<br>OUR PASSION.</h1>
+      <p>Professional detailing that brings your vehicle back to life.</p>
+      <a href="#services" class="button">EXPLORE SERVICES</a>
+    </div>
+  </section>
+
+  <section id="services">
+    <p class="gold">WHAT WE OFFER</p>
+    <h2>Our Services</h2>
+    <div class="services">
+      <article>
+        <h3>Interior Detailing</h3>
+        <p>Deep cleaning for carpets, seats, and interior surfaces.</p>
+      </article>
+      <article>
+        <h3>Exterior Detailing</h3>
+        <p>Professional washing and cleaning for a refreshed finish.</p>
+      </article>
+      <article>
+        <h3>Full Detail</h3>
+        <p>A complete interior and exterior detailing experience.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="about">
+    <p class="gold">ABOUT ELITE</p>
+    <h2>Excellence in Every Detail.</h2>
+    <p>We believe every vehicle deserves attention and care.
+    Our goal is to deliver a clean, refreshed driving experience.</p>
+  </section>
+
+  <section id="contact">
+    <p class="gold">GET STARTED</p>
+    <h2>Request a Quote</h2>
+    <form name="quote" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="quote">
+      <input name="name" placeholder="Your name" required>
+      <input name="email" type="email" placeholder="Your email" required>
+      <input name="vehicle" placeholder="Vehicle">
+      <textarea name="message" placeholder="What service are you interested in?" required></textarea>
+      <button type="submit">SEND REQUEST</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>ELITE DETAILING © 2026</p>
+    <p>DEMONSTRATION WEBSITE</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
